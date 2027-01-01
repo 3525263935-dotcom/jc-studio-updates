@@ -1,0 +1,45 @@
+{
+  "schema": "jcfeed/1",
+  "product": "jc-studio-commercial",
+  "channel": "stable",
+  "latest": "2.0.11-jc5.10.0",
+  "latest_build": 60,
+  "full_url": "",
+  "notes": "软件内商业版更新中心上线：点击软件升级按钮即可远程检查、验签、下载并自动更新",
+  "patches": [
+    {
+      "from_version": "2.0.10-jc5.7.0",
+      "to_version": "2.0.11-jc5.10.0",
+      "from_build": 57,
+      "to_build": 60,
+      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.0/jc_2.0.10-jc5.7.0_to_2.0.11-jc5.10.0.jcpack",
+      "size": 191330553,
+      "sha256": "e40dda609cb6798acf61830a654f99d111f9eba916f096d8d0cf51160898ef9e",
+      "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
+      "release_tag": "commercial-v2.0.11-jc5.10.0"
+    },
+    {
+      "from_version": "2.0.10-jc5.8.0",
+      "to_version": "2.0.11-jc5.10.0",
+      "from_build": 58,
+      "to_build": 60,
+      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.0/jc_2.0.10-jc5.8.0_to_2.0.11-jc5.10.0.jcpack",
+      "size": 191204477,
+      "sha256": "618ed9cea612ef47112b45569fc0a1d87f7e5162c9977be9957530f63b4471c2",
+      "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
+      "release_tag": "commercial-v2.0.11-jc5.10.0"
+    },
+    {
+      "from_version": "2.0.11-jc5.9.0",
+      "to_version": "2.0.11-jc5.10.0",
+      "from_build": 59,
+      "to_build": 60,
+      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.0/jc_2.0.11-jc5.9.0_to_2.0.11-jc5.10.0.jcpack",
+      "size": 499088,
+      "sha256": "f32888ea5a68b668c77325f815dd379258e3dde1a4c6cd44a0d818ce3d443670",
+      "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
+      "release_tag": "commercial-v2.0.11-jc5.10.0"
+    }
+  ],
+  "full_asset_suggestion": "JCStudio-2.0.11-jc5.10.0-full-not-required-for-update.zip"
+}
