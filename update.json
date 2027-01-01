@@ -13,8 +13,8 @@
       "from_build": 57,
       "to_build": 60,
       "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.0/jc_2.0.10-jc5.7.0_to_2.0.11-jc5.10.0.jcpack",
-      "size": 191330553,
-      "sha256": "e40dda609cb6798acf61830a654f99d111f9eba916f096d8d0cf51160898ef9e",
+      "size": 191330612,
+      "sha256": "f543c9fad41cd7b0b225262d8f4fce5eec249c16d011525774b7de4d6b24cb16",
       "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
       "release_tag": "commercial-v2.0.11-jc5.10.0"
     },
@@ -24,8 +24,8 @@
       "from_build": 58,
       "to_build": 60,
       "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.0/jc_2.0.10-jc5.8.0_to_2.0.11-jc5.10.0.jcpack",
-      "size": 191204477,
-      "sha256": "618ed9cea612ef47112b45569fc0a1d87f7e5162c9977be9957530f63b4471c2",
+      "size": 191205032,
+      "sha256": "2a4446ad66d1cf5b140cdf6da21a9dfcf64c2257f7588f5c145d5eff19575b6f",
       "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
       "release_tag": "commercial-v2.0.11-jc5.10.0"
     },
@@ -35,8 +35,8 @@
       "from_build": 59,
       "to_build": 60,
       "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.0/jc_2.0.11-jc5.9.0_to_2.0.11-jc5.10.0.jcpack",
-      "size": 499088,
-      "sha256": "f32888ea5a68b668c77325f815dd379258e3dde1a4c6cd44a0d818ce3d443670",
+      "size": 499640,
+      "sha256": "7e187eaa9b289168d03242438f821afe04ab420631de47a63f7235f6703ff761",
       "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
       "release_tag": "commercial-v2.0.11-jc5.10.0"
     }
