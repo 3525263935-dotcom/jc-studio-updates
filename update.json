@@ -5,40 +5,40 @@
   "latest": "2.0.11-jc5.10.0",
   "latest_build": 60,
   "full_url": "",
-  "notes": "软件内商业版更新中心上线：点击软件升级按钮即可远程检查、验签、下载并自动更新（更新器v1.1：自动定位旧程序目录、网络异常中文提示、自动回滚）",
+  "notes": "软件内商业版更新中心上线；更新器v1.1修复旧用户引导：自动定位/选择程序目录、网络失败中文提示不闪退、支持自更新；补丁/成品自动更新保护已开启",
   "patches": [
     {
       "from_version": "2.0.10-jc5.7.0",
       "to_version": "2.0.11-jc5.10.0",
       "from_build": 57,
       "to_build": 60,
-      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.1/jc_2.0.10-jc5.7.0_to_2.0.11-jc5.10.0.jcpack",
-      "size": 191332485,
-      "sha256": "c9d851d02072702b3fa632018a1738d450e2b5d8199b24decf01566ee7ce0080",
+      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.2/jc_2.0.10-jc5.7.0_to_2.0.11-jc5.10.0.jcpack",
+      "size": 191332498,
+      "sha256": "1e87d78df200967d3a8c0b8a8918a426505a4f3a58eba0aae4770dac3259e6eb",
       "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
-      "release_tag": "commercial-v2.0.11-jc5.10.1"
+      "release_tag": "commercial-v2.0.11-jc5.10.2"
     },
     {
       "from_version": "2.0.10-jc5.8.0",
       "to_version": "2.0.11-jc5.10.0",
       "from_build": 58,
       "to_build": 60,
-      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.1/jc_2.0.10-jc5.8.0_to_2.0.11-jc5.10.0.jcpack",
-      "size": 191331617,
-      "sha256": "ad76d3ba9899d689c10f81987b9c2fa731f353805edeac907b53f4236faa3c1b",
+      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.2/jc_2.0.10-jc5.8.0_to_2.0.11-jc5.10.0.jcpack",
+      "size": 191331634,
+      "sha256": "33769e34fca0402e27d72e9639df893d9d29454a61ab31f3476333ae280d989b",
       "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
-      "release_tag": "commercial-v2.0.11-jc5.10.1"
+      "release_tag": "commercial-v2.0.11-jc5.10.2"
     },
     {
       "from_version": "2.0.11-jc5.9.0",
       "to_version": "2.0.11-jc5.10.0",
       "from_build": 59,
       "to_build": 60,
-      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.1/jc_2.0.11-jc5.9.0_to_2.0.11-jc5.10.0.jcpack",
-      "size": 626230,
-      "sha256": "b3e5f3fb71684725e5b621777a5e83a2eb732cc476a73d11efd80eb3c608badb",
+      "url": "https://github.com/3525263935-dotcom/jc-studio-updates/releases/download/commercial-v2.0.11-jc5.10.2/jc_2.0.11-jc5.9.0_to_2.0.11-jc5.10.0.jcpack",
+      "size": 626250,
+      "sha256": "6329ad40295dc33a673516c5fb2faeec59ed8ed49621c890649195e70df51702",
       "notes": "新增软件内『商业版更新中心』与一键升级按钮：页面检测远程更新源，启动独立更新器验签下载，等待主程序退出后事务式替换，完成后自动打开新版。\n本版仍基于官方2.0.11内核，完整保留商业授权、聚创Logo、新UI和内置本地AI音轨分离。",
-      "release_tag": "commercial-v2.0.11-jc5.10.1"
+      "release_tag": "commercial-v2.0.11-jc5.10.2"
     }
   ]
 }
